@@ -71,6 +71,7 @@ Quick reference guides (QRGs) get a Q-code (D-128, D-129, [PG-Rules 11.5](../rul
 | Q5101 | Run the EU Sales List (Tax, 510–519 Indirect Tax) | 2026-12-17 | Assigned (2026-12-17) |
 | Q5102 | Run the VAT Return for a Settlement Period (Tax, 510–519 Indirect Tax) | 2026-12-17 | Assigned (2026-12-17) |
 | Q1001 | Get D365 Help from AVA (General, 100–109 High-level and general D365 guides) | 2026-12-17 | Assigned (2026-12-17) |
+| Q3501 | Correct Site and Warehouse on Purchase Agreement Lines (Procurement, 350–359 Purchase Agreements) | 2026-12-21 | Provisional |
 
 ## Getting a code (D-112)
 
