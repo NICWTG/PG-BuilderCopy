@@ -870,6 +870,17 @@
         "owner": "Daniel Moreira",
         "status": "Assigned",
         "note": "Proposed by Claude; confirmed by the PG Admin on 2026-12-17, with the 100-109 family opened for QRGs (D-129, D-135)."
+      },
+      {
+        "code": "Q3501",
+        "title": "Correct Site and Warehouse on Purchase Agreement Lines",
+        "family": "350-359 Purchase Agreements",
+        "area": "Procurement",
+        "source": "Daily PA Fulfillment Reports SOP (PA_report_SOP.docx, draft v0.2), approved by the Procurement BPO",
+        "allocated": "2026-12-21",
+        "owner": "Nicholas Barnes",
+        "status": "Provisional",
+        "note": "Proposed by Claude; the PG Admin confirms it (D-129)."
       }
     ]
   },
