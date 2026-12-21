@@ -1,8 +1,8 @@
 {
  "register": "PG stakeholder register",
- "version": "0.5",
- "date": "2026-12-17",
- "owner": "Daniel Moreira",
+ "version": "0.6",
+ "date": "2026-12-21",
+ "owner": "Nicholas Barnes",
  "decision": "D-108",
  "status": "Current baseline. Held in the PG-Builder repository; the register owner maintains it.",
  "note": "Guidance, not a fixed list. Stakeholder types: BPO, Reviewer, SME (source contributors count as SMEs); Program leadership is for reference only and never fills a card field. The BPO is the default approver and may nominate someone to review for them. Guides name roles, never people (D-099).",
@@ -112,6 +112,15 @@
    "stream": "PG owners",
    "series": null,
    "person": "daniel-moreira",
+   "types": [
+    "PG owner"
+   ],
+   "scope": "Owners"
+  },
+  {
+   "stream": "PG owners",
+   "series": null,
+   "person": "nicholas-barnes",
    "types": [
     "PG owner"
    ],
@@ -685,7 +694,7 @@
   {
    "id": "daniel-moreira",
    "name": "Daniel Moreira",
-   "title": "PG owner and register owner"
+   "title": "PG owner"
   },
   {
    "id": "donnie-ranti",
@@ -771,7 +780,7 @@
   {
    "id": "nicholas-barnes",
    "name": "Nicholas Barnes",
-   "title": "Procurement Operations Specialist"
+   "title": "Procurement Operations Specialist; PG Admin and register owner"
   },
   {
    "id": "nikhil-sehgal",
@@ -863,6 +872,11 @@
    "version": "0.4",
    "date": "2026-12-10",
    "change": "Taran Crowley-Sweet becomes a Reviewer and SME in P2P (he helps on PTRS and is copied on updates involving Ghada Boulos) and a Reviewer as well as SME in R2R (PG Admin, 10 December; 7 December sync)."
+  },
+  {
+   "version": "0.6",
+   "date": "2026-12-21",
+   "change": "Nicholas Barnes becomes the PG Admin and register owner, and a PG owner, taking over from Daniel Moreira, who stays a PG owner (D-138)."
   }
  ]
 }

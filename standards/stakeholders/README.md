@@ -5,8 +5,8 @@ Who is involved in each stream's procedure guides: the business process owners (
 | Field | Value |
 |---|---|
 | Authority | [`PG_Stakeholder_Register.json`](PG_Stakeholder_Register.json). This page is its readable view; they change together. |
-| Version | 0.5 (2026-12-17): April Pei is an SME in Tax as well as O2C. 0.4 (2026-12-10): Taran Crowley-Sweet is a Reviewer and SME in P2P and R2R. 0.3 (2026-12-08): PG owners added (D-114) |
-| PG Admin | Daniel Moreira, as for the [numbering register](../numbering/README.md) |
+| Version | 0.6 (2026-12-21): Nicholas Barnes is the PG Admin and a PG owner (D-138). 0.5 (2026-12-17): April Pei is an SME in Tax as well as O2C. 0.4 (2026-12-10): Taran Crowley-Sweet is a Reviewer and SME in P2P and R2R. 0.3 (2026-12-08): PG owners added (D-114) |
+| PG Admin | Nicholas Barnes (D-138), as for the [numbering register](../numbering/README.md) |
 | Source | Copilot directory lookups (job titles as listed in Teams) and its stakeholder table of 2 December 2026, reviewed and curated by the PG Admin |
 
 ## How it is used
@@ -37,7 +37,8 @@ The people who build guides: the assignee on a card and on its ADO ticket, and t
 
 | Name | Teams job title | Stakeholder type |
 |---|---|---|
-| Daniel Moreira | PG owner and PG Admin | PG owner |
+| Daniel Moreira | PG owner | PG owner |
+| Nicholas Barnes | Procurement Operations Specialist; PG Admin | PG owner |
 | Ken Lee | Finance Transformation Leader | PG owner |
 | Robie Cochon | Accounting Transformation Manager | PG owner |
 

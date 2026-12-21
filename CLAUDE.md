@@ -1,6 +1,6 @@
 # Working rules for Claude in this repository
 
-The rules for building guides are in one file, owned by Daniel Moreira and shared with everyone who builds guides. Follow them in full:
+The rules for building guides are in one file, owned by the PG Admin, Nicholas Barnes (D-138), and shared with everyone who builds guides. Follow them in full:
 
 @standards/rules/PG-Rules.md
 
@@ -21,7 +21,7 @@ The [PG Builder Board](https://claude.ai/artifact/5GPzzPrEYyUSAn12EBgWLf) page c
 - **Start of a session that touches guides:** read what changed since `meta/sync.lastSyncAt`: `log` entries not written by `claude`, rounds with status `answered`, and meetings with `processed: false`. Carry them into the repository, then set `meta/sync.lastSyncAt`.
 - **Every change Claude commits to a guide updates its card in the same turn:** lane, version, next action, item counts and links, plus a `log` entry with `by: "claude"`.
 - **Lanes:** Claude never moves a card to Sent for sign-off, Ready to publish or Published, and never marks a round sent, unless the PG Admin says it happened. A lane Claude infers gets `confirmed: false`.
-- **Numbering and stakeholders** are read-only on the board. When the register in `standards/numbering/` or `standards/stakeholders/` changes, refresh `meta/register` or `meta/stakeholders` in the same turn. When `standards/rules/PG-Rules.md` changes, refresh `meta/rules` from `tools/board_rules.py`, which the PG Rules tab shows.
+- **Numbering and stakeholders** are read-only on the board. The board is shared with the original PG Builder repository, so this repository never writes the board's `meta/register`, `meta/stakeholders` or `meta/rules`, even when `standards/numbering/`, `standards/stakeholders/` or `standards/rules/PG-Rules.md` change here (D-138). Cards and `log` entries for this repository's guides are written as usual.
 - **Page code:** before republishing the board, read the live version and work from it.
 
 ## Guided commands (D-114, D-134)

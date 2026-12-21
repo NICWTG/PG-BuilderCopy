@@ -1,7 +1,7 @@
 # Who must review a change (D-109, D-112).
 # Everything needs the PG Admin's review: the rules, standards, templates, tools, the board,
 # CLAUDE.md, READMEs, stream logs and the repository layout.
-*                  @Kintukka2
+*                  @NICWTG
 
 # Except a guide's own folder: its author (the card's assignee) owns it, and Claude may
 # merge a pull request that changes only that folder once it is ready (CLAUDE.md).

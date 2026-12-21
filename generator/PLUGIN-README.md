@@ -24,4 +24,4 @@ A Word file named `CLAUDE-TBC-<Title> PG v0.1.docx`, stamped *Generator draft: n
 
 ## Questions
 
-The PG Admin, Daniel Moreira. This plugin is built from the PG Builder repository; do not edit it by hand.
+The PG Admin, Nicholas Barnes. This plugin is built from the PG Builder repository; do not edit it by hand.

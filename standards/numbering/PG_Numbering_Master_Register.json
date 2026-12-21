@@ -1,8 +1,8 @@
 {
   "standard": "PG numbering master register",
-  "version": "2.8",
+  "version": "2.9",
   "date": "2026-12-21",
-  "owner": "Daniel Moreira",
+  "owner": "Nicholas Barnes",
   "status": "Current numbering baseline. Held in the PG-Builder repository as the single allocation authority (D-070).",
   "evidence": "Daniel confirms numbering changes completed. November 17 screenshot verifies 300, 310, 320, 340, 350 and 361; prior screenshots confirm 398, 399 and 500. Other assignments use the established registers and chat decisions. This is not an independent live-link or content-approval audit.",
   "families": [
@@ -918,6 +918,11 @@
       "version": "2.8",
       "date": "2026-12-21",
       "change": "Acquire to Retire merges into R2R. Asset Leasing takes its assigned code 462 and Capital Development is assigned 463 in 460-469 Asset Accounting, confirmed by the PG Admin, who renamed the Training Hub files 902 and 901 on 2026-12-21 (D-137)."
+    },
+    {
+      "version": "2.9",
+      "date": "2026-12-21",
+      "change": "Nicholas Barnes is the PG Admin in this repository and confirms codes from now on (D-138). No codes change."
     }
   ]
 }
