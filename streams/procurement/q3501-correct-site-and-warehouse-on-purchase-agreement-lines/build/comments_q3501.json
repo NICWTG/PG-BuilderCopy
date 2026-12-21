@@ -1,0 +1,6 @@
+[
+ ["item Q3501-04]", "Q3501-04 [Q04] — The report email. The SOP (step 2) says to open the daily PA fulfillment report email for the entity but gives no sender or subject line to search for, or whether there is one report per entity. Non-blocking: the step works without it."],
+ ["item Q3501-01]", "Q3501-01 [Q01] — Which Site and Warehouse values count as incorrect. The SOP (step 4) says to find lines where the values are missing, with the example \"Site: PA\" and \"Warehouse: PA\"; the 350 PG says both must be PA. Blank, anything other than PA, or both? And how does such a line appear in the report?"],
+ ["item Q3501-02]", "Q3501-02 [Q02] — Finding the POs released from an Effective PA. The SOP (Exceptions or Notes) says to locate the related POs and confirm Site and Warehouse show PA, but not how to reach them from the PA or where on the PO the fields sit."],
+ ["item Q3501-03]", "Q3501-03 [Q03] — A released PO with the wrong values. The SOP does not say whether the reader corrects Site and Warehouse on the PO or refers it on, and to whom."]
+]
