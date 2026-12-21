@@ -4,8 +4,8 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 
 | Field | Value |
 |---|---|
-| IDs | D-001 to D-137; D-057 never used. The next ID is **D-138**. |
-| PG Admin | Daniel Moreira |
+| IDs | D-001 to D-138; D-057 never used. The next ID is **D-139**. |
+| PG Admin | Nicholas Barnes, from 21 December 2026 (D-138); Daniel Moreira before |
 | Basis | The rules review of 2 December 2026 (D-109): every rule and decision classified, then decided row by row by the owner. |
 
 ## Status
@@ -13,7 +13,7 @@ Every decision ID in the PG Builder, in one place (D-109). The full text of each
 | Status | Meaning | Count |
 |---|---|---|
 | **Rule** | A standing rule. *Goes to* names the rule it belongs to in [PG-Rules.md](../rules/PG-Rules.md). | 58 |
-| **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 48 |
+| **Record** | What happened to a guide or the project. Kept as history in its stream log; not a rule. | 49 |
 | **Superseded** | Replaced by a later decision, named in *Goes to*. | 15 |
 | **Retired** | No longer applies. | 4 |
 
@@ -162,6 +162,7 @@ Record every new decision here first, with the next ID, then in the stream log i
 | D-135 | 2026-12-17 | The General family 100–109 opens for QRG codes (Q10NN): QRGs for every D365 user that fall in no core stream, starting with Q1001 *Get D365 Help from AVA*. PG codes in the family stay planned (D-102) | Record | Numbering | Register v2.7 (`qrg_open`); `tools/pg_number.py`; the PG Admin is the SME and approver for AVA content | [D365](../../streams/general/Decisions.md#2-decisions-log) |
 | D-136 | 2026-12-17 | 240 comes off hold: direct debit has been live since the AU go-live (April Pei, ADO 16894, 14 December); the open ADO tickets were not closed. The direct debit run (DD-CPJL journal, approval, Create and send) moves from 220 topic 6 into 240, and 220 topic 6 links to it | Record | — | Lifts the hold of D-113; reverses the placement in D-091. 240 is rebuilt from the November training and the SKSoft configuration document; 220 changes at its next version | [O2C](../../streams/o2c/Decisions.md#8-decisions-log) |
 | D-137 | 2026-12-21 | Acquire to Retire (A2R) merges into R2R: the Training Hub drops the A2R area, 100 Fixed Assets stays replaced by 460 and 461, Asset Leasing takes 462 and Capital Development 463 in 460–469 Asset Accounting, and the PG Admin renames the Hub files 902 and 901 | Record | Numbering | Register v2.8; R2R Word standard; Training Hub list; the Atlas Training Hub page; 461 v1.1 links to 463 | [R2R](../../streams/r2r/Decisions.md#3-decisions-log) |
+| D-138 | 2026-12-21 | Nicholas Barnes is the PG Admin in this repository, a fork of the PG Builder, taking over from Daniel Moreira. Earlier records stay as written. The board stays shared with the original repository: this repository writes its own cards and log entries but never the board's rules, stakeholders or numbering data | Record | — | PG-Rules 7.4 v1.15; CLAUDE.md; stakeholder register v0.6; numbering register v2.9; CODEOWNERS; generator text | [D365](../../streams/general/Decisions.md#2-decisions-log) |
 
 ## D-109: the rules review of 2 December 2026
 

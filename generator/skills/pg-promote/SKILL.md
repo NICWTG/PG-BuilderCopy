@@ -14,7 +14,7 @@ Run `/pg-check` on the draft. Fix anything that fails, so the PG owner starts fr
 
 ## 2. Write the handover note
 
-Write a short note the person can paste into an email or a Teams message to the PG Admin (Daniel Moreira) or a PG owner:
+Write a short note the person can paste into an email or a Teams message to the PG Admin (Nicholas Barnes) or a PG owner:
 
 - **Guide:** the working title, the stream, and the task and role it covers.
 - **Draft:** the file name, and that it is a Generator draft (v0.1, code TBC).
